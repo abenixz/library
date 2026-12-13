@@ -21,7 +21,6 @@ body {
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: 200px 1fr auto;
-    border: solid;
 }
 
 .empty-message {

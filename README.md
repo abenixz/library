@@ -1,1 +1,1 @@
-A simple book library for the odin project for object constructors concepts.
+A simple book library for the object constructors concepts from the odin project.
