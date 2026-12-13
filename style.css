@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: JakartaSans;
+    src: url(fonts/PlusJakartaSans-VariableFont_wght.woff2) format('woff2');
+}
+
+body {
+    font-family: 'JakartaSans', sans-serif, system-ui, -apple-system;
+}
+
+.main-container {
+    min-height: 100vh;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 200px 1fr auto;
+    border: solid;
+}
+
+.empty-message {
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-top: 2rem;
+    color: #959393;
+}
+
+/* header style */
+.header {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    grid-row: 1 / 2;
+    padding: 10px 20px;
+    margin-top: 40px;
+}
+
+.header h1 {
+    font-weight: 900;
+    font-size: 30px;
+}
+
+.add-book-button {
+    padding: 10px 23px;
+    background-color: #1992d4;
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+/* form style */
+dialog {
+    margin: auto;
+    min-width: 390px;
+    min-height: 430px;
+    padding: 30px 10px;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1),
+        0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+dialog[open] {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+
+dialog:modal {
+    overscroll-behavior: contain;
+}
+
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    overscroll-behavior: contain;
+}
+
+form {
+    width: 290px;
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: repeat(6, 1fr);
+    gap: 5px;
+}
+
+form h3 {
+    padding-bottom: 10px;
+    grid-column: 1 / span 2;
+    grid-row: 1 / 2;
+    font-weight: 700;
+}
+
+.form-group-title {
+    grid-column: 1 / span 2;
+    grid-row: 2 / 3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.form-group-author {
+    grid-column: 1 / span 2;
+    grid-row: 3 / 4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+
+}
+
+.form-group-pages {
+    grid-column: 1 / span 2;
+    grid-row: 4 / 5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.form-group-read {
+    grid-column: 1 / span 2;
+    grid-row: 5 / 6;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+    padding-left: 3px;
+}
+
+.btn-submit-container {
+    grid-column: 1 / span 2;
+    grid-row: 6 / 7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    margin-top: 10px;
+}
+
+.btn-submit {
+    padding: 10px 23px;
+    background-color: #1992d4;
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 5px;
+    width: 100%
+}
+
+input {
+    font-family: 'JakartaSans', sans-serif, system-ui, -apple-system;
+    border: none;
+    border-bottom: 1px solid rgb(162, 161, 161);
+    padding: 2px;
+}
+
+label {
+    font-weight: 300;
+}
+
+input:valid {
+    border: 1px solid rgb(8, 93, 61);
+}
+
+/* card style */
+.books-container {
+    grid-row: 2 / 3;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    align-content: start;
+    justify-content: start;
+    gap: 1em;
+    padding: 10px;
+}
+
+.book-card {
+    background-color: #edecec91;
+    border-radius: 10px;
+    min-height: 160px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.book-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.card-buttons {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-buttons button {
+    padding: 5px 10px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-family: 'JakartaSans', sans-serif, system-ui, -apple-system;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.delete-button {
+    background-color: #f47957;
+}
+
+.toggle-button {
+    background-color: #4daadc;
+}
+
+.footer {
+    grid-row: 3/4;
+    display: flex;
+    justify-content: center;
+    color: #747373;
+    padding: 10px;
+    font-size: 13px;
+}
+
+.footer a {
+    text-decoration: none;
+    text-decoration-line: underline;
+    color: #131313;
+}

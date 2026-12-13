@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="header">
+            <h1>Library</h1>
+            <button class="add-book-button" id="open-modal-btn">Add New Book</button>
+            <dialog id="add-new-book-modal" closedby="any">
+                <form>
+                    <h3> Add a New Book</h3>
+                    <div class="form-group form-group-title">
+                        <label for="title">Title *</label>
+                        <input id="title" type="text" name="title" placeholder="Why We Sleep" required>
+
+                    </div>
+                    <div class="form-group form-group-author">
+                        <label for="author">Author *</label>
+                        <input id="author" type="text" name="author" placeholder="Matthew Walker" required>
+                    </div>
+                    <div class="form-group form-group-pages">
+                        <label for="pages">Pages *</label>
+                        <input id="pages" type="number" name="pages" required>
+                    </div>
+                    <div class="form-group form-group-read">
+                        <input type="checkbox" id="read" name="read">
+                        <label for="read">I have read this book</label>
+                    </div>
+                    <div class="btn-submit-container">
+                        <button class="btn btn-submit" type="submit">Add Book</button>
+                    </div>
+
+                </form>
+            </dialog>
+        </div>
+        <div class="books-container">
+
+        </div>
+        <div class="footer">
+            <p>Made with by <a href="https://github.com/abenixz">abenixz</a></p>
+        </div>
+    </div>
+</body>
+
+</html>
